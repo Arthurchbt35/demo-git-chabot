@@ -63,3 +63,29 @@ git commit -m "Commit merge"
 ![alt text](image-1.png)
 
 git rebase réecrit l'historique de commit au dessus d'une nouvelle branche
+
+# Tp-05
+
+3. Je pense que l'on y verra les branches creer dans le Tp4 et celle que l'on vient de refaire.
+
+```
+C:\Users\chabo\Downloads\merge-lab>git remote -v
+origin  git@github.com:Arthurchbt35/demo-git-chabot.git (fetch)
+origin  git@github.com:Arthurchbt35/demo-git-chabot.git (push)
+
+C:\Users\chabo\Downloads\merge-lab>git branch -vv
+  feature-a 66974d9 Question 3 + Reponse
+  feature-b 48e53d0 Modification dans feature-b
+  feature-c d48627b Modif feature-c
+* main      10fcc1a [origin/main] Fin tp4
+```
+
+4. Sorti du git remote -v
+
+```
+C:\Users\chabo\Downloads\merge-lab>git remote -v
+https-origin    https://github.com/Arthurchbt35/demo-git-chabot.git (fetch)
+https-origin    https://github.com/Arthurchbt35/demo-git-chabot.git (push)
+origin  git@github.com:Arthurchbt35/demo-git-chabot.git (fetch)
+origin  git@github.com:Arthurchbt35/demo-git-chabot.git (push)
+```
