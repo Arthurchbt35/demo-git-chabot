@@ -3,4 +3,8 @@ Ligne 2
 Ligne 3
 Ligne 4
 Ligne 5
+<<<<<<< HEAD
 Ligne 66
+=======
+Ligne 6
+>>>>>>> feature-c
