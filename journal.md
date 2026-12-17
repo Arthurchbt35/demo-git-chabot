@@ -89,3 +89,7 @@ https-origin    https://github.com/Arthurchbt35/demo-git-chabot.git (push)
 origin  git@github.com:Arthurchbt35/demo-git-chabot.git (fetch)
 origin  git@github.com:Arthurchbt35/demo-git-chabot.git (push)
 ```
+
+7. Je pense qu'il n'y auras aucun probleme a pull la modification n'ayant aucun changement en local depuis mon push. 16/12/2026 18h13
+
+8. Je pense que cela ne prendras que le nouveau commit. 17/12/2026 11h20
