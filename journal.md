@@ -93,3 +93,26 @@ origin  git@github.com:Arthurchbt35/demo-git-chabot.git (push)
 7. Je pense qu'il n'y auras aucun probleme a pull la modification n'ayant aucun changement en local depuis mon push. 16/12/2026 18h13
 
 8. Je pense que cela ne prendras que le nouveau commit. 17/12/2026 11h20
+
+```
+C:\Users\chabo\Downloads\merge-lab>git lg
+* 764299f (origin/main, origin/HEAD) Update README with new modification details
+| * c6abd41 (HEAD -> main) Ajout prediction fetch
+|/
+* f4b2429 Add modification note to README
+* ff19f21 Creation README
+* 10fcc1a Fin tp4
+* f653c47 Fin tp4
+*   af481c3 Commit merge
+|\
+| * d48627b (feature-c) Modif feature-c
+* | 28d239e Modif Main
+|/
+*   77f8a38 Merge branch 'feature-b'
+|\
+| * 48e53d0 (feature-b) Modification dans feature-b
+* | 55b58a5 Commit sur un autre fichier
+|/
+* 66974d9 (feature-a) Question 3 + Reponse
+* cc3bac3 Premier commit
+```
